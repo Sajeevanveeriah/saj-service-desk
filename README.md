@@ -12,7 +12,8 @@ The checked-in versions are exact, not ranges.
 | --- | --- |
 | Node.js | 24.19.0 tested locally |
 | npm | 11.17.0 tested locally |
-| Next.js | 16.3.4 |
+| Next.js | 16.4.6 |
+| Better Auth | 1.7.30 |
 | React | 19.2.8 |
 | TypeScript | 5.9.3 |
 | PostgreSQL | 18.6 |
@@ -23,10 +24,9 @@ PostgreSQL is used in development and production. Browser storage is not a busin
 
 ## Windows PowerShell 7 setup
 
-Run these commands from the project folder. Quoted paths are intentional and work when a parent folder contains spaces.
+Run these commands from the repository root.
 
 ```powershell
-Set-Location -LiteralPath 'C:\Dev\Saj-Service-Desk'
 Copy-Item -LiteralPath '.env.example' -Destination '.env'
 ```
 
@@ -51,7 +51,7 @@ docker compose ps
 Install the pinned project dependencies, apply migrations and add the labelled demonstration records:
 
 ```powershell
-npm install
+npm ci
 npm run db:migrate
 npm run db:seed
 ```
