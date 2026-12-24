@@ -336,3 +336,7 @@ The complete server-capable source remains in this repository for deployment to 
 ## Project handoff
 
 Read the [project handoff](HANDOFF.md) for current work, checks and the next step.
+
+## Dependency maintenance, 24 December 2026
+
+Use Node.js 24 and npm ci for the service desk. The lockfile now resolves Vite 8.4.5, parse5 8.1.1 and patched semver releases. No database migrations are needed.
