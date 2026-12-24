@@ -2,6 +2,10 @@
 
 Maintain the service desk for requests, jobs, quotes, invoices, payments and attachments.
 
+## 24 December 2026 | Patch Vite, parse5 and semver
+
+Use Node.js 24 and npm ci for the service desk. The lockfile now resolves Vite 8.4.5, parse5 8.1.1 and patched semver releases. No database migrations are needed. The updated npm lockfiles returned no known vulnerabilities in the 24 December audit.
+
 ## Work at 12 December 2026
 
 - Updated Better Auth to 1.7.30 and Next.js and `eslint-config-next` to 16.4.6. Updated the lockfile for the affected `typescript-eslint`, `minimatch` and `cross-spawn` chains without adding overrides.
