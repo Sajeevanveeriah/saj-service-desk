@@ -10,7 +10,7 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 
 ## Project handoff
 
-Read [HANDOFF.md](HANDOFF.md) when starting or resuming work. Before switching between Claude and Codex, record the current task, changes, checks and next step there.
+Read [HANDOFF.md](HANDOFF.md) when starting or resuming work. Before a handoff or platform change, record the current task, changes, checks and next step there.
 
 ## Verify
 
